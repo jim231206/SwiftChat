@@ -1,5 +1,7 @@
 # Taylor Swift Data Analyst
 
+"Can I ask you a Question...?"
+
 A small, local Python portfolio project for exploring Taylor Swift song and album data with natural-language questions. It supports rankings, comparisons, similarity searches, trends, album/year filters, and follow-up questions. The desktop interface uses PySide6; the same query engine is available in the terminal.
 
 For example, try `Which is the saddest album?`, `Find songs similar to Style`, or `How has energy changed over time?`
@@ -65,5 +67,6 @@ The tests do not need an Ollama server. Terminal mode **2** runs the same suites
 ## Dataset and distribution
 
 The dataset in `data/taylor_songs.csv` is based on the [`taylor` R package by W. Jake Thompson and contributors](https://taylor.wjakethompson.com/articles/taylor), specifically its `taylor_all_songs` song data. The package documents the audio features as originating from SoundStat; this CSV does not include the package's lyrics column.
+The database contains songs from Taylor's 12th Studio Album "The Life of a Showgirl" (Standard Edition), as well as every other Taylor swift song prior to the release of aforementioned album.
 
 The upstream [`taylor` repository](https://github.com/wjakethompson/taylor) is published under an [MIT license](https://github.com/wjakethompson/taylor/blob/main/LICENSE.md). Its copyright and full license notice are included in [THIRD_PARTY_LICENSES/taylor-LICENSE.md](THIRD_PARTY_LICENSES/taylor-LICENSE.md). This is the upstream project's license, not a license for SwiftChat's own code. Check any separate conditions attached to the underlying data sources before publishing the CSV.
